@@ -44,4 +44,6 @@ public class PrimeFinderThread extends Thread{
         return primes;
     }
 
+    public boolean termino() {
+    }
 }
